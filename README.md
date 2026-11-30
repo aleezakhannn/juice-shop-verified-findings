@@ -19,9 +19,9 @@ Product review and customer feedback fields were also tested with XSS payloads a
 
 ## Evidence
 
-![SQL injection login bypass](images/sqli-login.png)
-![Reflected XSS in search](images/xss-search.png)
-![DOM-based XSS via search URL](images/dom-xss-search.png)
+- [SQL injection login bypass](images/sqli-login.png)
+- [Reflected XSS in search](images/xss-search.png)
+- [DOM-based XSS via search URL](images/dom-xss-search.png)
 
 ## Method
 
